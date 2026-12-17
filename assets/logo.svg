@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="ARA 1393 logo: lime weak-signal network">
+  <rect width="240" height="240" rx="52" fill="#0b1206"/>
+  <g stroke="#4d7c0f" stroke-width="4" opacity="0.85">
+    <line x1="120" y1="120" x2="52" y2="64"/>
+    <line x1="120" y1="120" x2="188" y2="58"/>
+    <line x1="120" y1="120" x2="196" y2="164"/>
+    <line x1="120" y1="120" x2="58" y2="182"/>
+    <line x1="52" y1="64" x2="188" y2="58"/>
+    <line x1="58" y1="182" x2="196" y2="164"/>
+  </g>
+  <circle cx="52" cy="64" r="15" fill="#16240a" stroke="#a3e635" stroke-width="5"/>
+  <circle cx="188" cy="58" r="11" fill="#16240a" stroke="#fde68a" stroke-width="4" stroke-dasharray="6 5"/>
+  <circle cx="196" cy="164" r="14" fill="#16240a" stroke="#a3e635" stroke-width="5"/>
+  <circle cx="58" cy="182" r="10" fill="#16240a" stroke="#fde68a" stroke-width="4" stroke-dasharray="6 5"/>
+  <circle cx="120" cy="120" r="26" fill="#a3e635"/>
+  <circle cx="120" cy="120" r="26" fill="none" stroke="#bef264" stroke-width="3" opacity="0.6"/>
+  <text x="120" y="129" text-anchor="middle" font-family="system-ui,sans-serif" font-size="21" font-weight="bold" fill="#1a2e05">93</text>
+</svg>
